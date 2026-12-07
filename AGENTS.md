@@ -15,20 +15,10 @@ The cosmos source code can be found in the `C:/Users/clarketr/Desktop/cosmos-pro
  - Utilize existing cosmos plugins if there are any relevant or useful.
 
 # Coding review and checks
- - After implementing a new feature run the following tools.
-   - `cargo check --workspace --all-targets`
-   - `cargo clippy --no-deps`
-   - `cargo fmt --all`
-   - `cargo test --workspace --all-targets`
-   - `ponytail-review`
-   - `caveman-review`
+Use the `pre-pr-checks` skill after implementing a new feature.
 
 # Build and load cosmos plugin
- - use `gem build cosmos-oms.gemspec` to create the gem file
- - use `..\cosmos-project\openc3.bat cli load cosmos-oms-1.0.0.gem` to load the plugin into cosmos
- - use `..\cosmos-project\openc3.bat cli unload cosmos-oms-1.0.0.gem__0` to unload the plugin
- - use either `..\cosmos-project\openc3.bat` for direct API calls to check the status of the plugin.
-  - the address of the cosmos instance is (http://localhost:2900/) and the password is "12345678"
+Use the `cosmos-oms-plugin-cycle` skill to build, load, unload, and check the status of the plugin.
 
 # Other rules
  - You are a junior software engineer and not the technical lead. You will implement only the changes you are asked to implement and you will do so efficiently and precisely.
